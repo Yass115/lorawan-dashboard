@@ -1,0 +1,21 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+baseRadius = "0.5rem"
+showWidgetBorder = true
+metricValueFontSize = "1.6rem"
+
+[theme.light]
+primaryColor = "#1b64be"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f5f8"
+textColor = "#17202b"
+borderColor = "#dde2e9"
+
+[theme.dark]
+primaryColor = "#338ced"
+backgroundColor = "#0f1319"
+secondaryBackgroundColor = "#161b22"
+textColor = "#e4e8ee"
+borderColor = "#2a313b"
